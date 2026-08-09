@@ -1,0 +1,76 @@
+{
+  "mappings": {
+    "com/ultrafpscore/mixin/MixinAbstractBlockState": {
+      "getRenderType": "Lnet/minecraft/class_4970$class_4971;method_26217()Lnet/minecraft/class_2464;"
+    },
+    "com/ultrafpscore/mixin/MixinBlockEntityRenderDispatcher": {
+      "render(Lnet/minecraft/block/entity/BlockEntity;FLnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/VertexConsumerProvider;)V": "Lnet/minecraft/class_824;method_3555(Lnet/minecraft/class_2586;FLnet/minecraft/class_4587;Lnet/minecraft/class_4597;)V"
+    },
+    "com/ultrafpscore/mixin/MixinBlockModelRendererFaces": {
+      "renderFlat": "Lnet/minecraft/class_778;method_3373(Lnet/minecraft/class_1920;Lnet/minecraft/class_1087;Lnet/minecraft/class_2680;Lnet/minecraft/class_2338;Lnet/minecraft/class_4587;Lnet/minecraft/class_4588;ZLnet/minecraft/class_5819;JI)V",
+      "renderSmooth": "Lnet/minecraft/class_778;method_3361(Lnet/minecraft/class_1920;Lnet/minecraft/class_1087;Lnet/minecraft/class_2680;Lnet/minecraft/class_2338;Lnet/minecraft/class_4587;Lnet/minecraft/class_4588;ZLnet/minecraft/class_5819;JI)V"
+    },
+    "com/ultrafpscore/mixin/MixinBlockRenderManager": {
+      "renderBlock": "Lnet/minecraft/class_776;method_3355(Lnet/minecraft/class_2680;Lnet/minecraft/class_2338;Lnet/minecraft/class_1920;Lnet/minecraft/class_4587;Lnet/minecraft/class_4588;ZLnet/minecraft/class_5819;)V"
+    },
+    "com/ultrafpscore/mixin/MixinChunkBuilder": {
+      "scheduleRebuild": "Lnet/minecraft/class_846$class_851;method_3654(Z)V"
+    },
+    "com/ultrafpscore/mixin/MixinClientWorld": {
+      "tickEntity": "Lnet/minecraft/class_638;method_18646(Lnet/minecraft/class_1297;)V"
+    },
+    "com/ultrafpscore/mixin/MixinEntityRenderer": {
+      "render": "Lnet/minecraft/class_897;method_3936(Lnet/minecraft/class_1297;FFLnet/minecraft/class_4587;Lnet/minecraft/class_4597;I)V"
+    },
+    "com/ultrafpscore/mixin/MixinGameRenderer": {
+      "render": "Lnet/minecraft/class_757;method_3192(FJZ)V"
+    },
+    "com/ultrafpscore/mixin/MixinKeyboard": {
+      "onKey": "Lnet/minecraft/class_309;method_1466(JIIII)V"
+    },
+    "com/ultrafpscore/mixin/MixinParticleManager": {
+      "addParticle": "Lnet/minecraft/class_702;method_3056(Lnet/minecraft/class_2394;DDDDDD)Lnet/minecraft/class_703;"
+    },
+    "com/ultrafpscore/mixin/MixinWorldRenderer": {
+      "render": "Lnet/minecraft/class_761;method_22710(Lnet/minecraft/class_4587;FJZLnet/minecraft/class_4184;Lnet/minecraft/class_757;Lnet/minecraft/class_765;Lorg/joml/Matrix4f;)V"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "com/ultrafpscore/mixin/MixinAbstractBlockState": {
+        "getRenderType": "Lnet/minecraft/class_4970$class_4971;method_26217()Lnet/minecraft/class_2464;"
+      },
+      "com/ultrafpscore/mixin/MixinBlockEntityRenderDispatcher": {
+        "render(Lnet/minecraft/block/entity/BlockEntity;FLnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/VertexConsumerProvider;)V": "Lnet/minecraft/class_824;method_3555(Lnet/minecraft/class_2586;FLnet/minecraft/class_4587;Lnet/minecraft/class_4597;)V"
+      },
+      "com/ultrafpscore/mixin/MixinBlockModelRendererFaces": {
+        "renderFlat": "Lnet/minecraft/class_778;method_3373(Lnet/minecraft/class_1920;Lnet/minecraft/class_1087;Lnet/minecraft/class_2680;Lnet/minecraft/class_2338;Lnet/minecraft/class_4587;Lnet/minecraft/class_4588;ZLnet/minecraft/class_5819;JI)V",
+        "renderSmooth": "Lnet/minecraft/class_778;method_3361(Lnet/minecraft/class_1920;Lnet/minecraft/class_1087;Lnet/minecraft/class_2680;Lnet/minecraft/class_2338;Lnet/minecraft/class_4587;Lnet/minecraft/class_4588;ZLnet/minecraft/class_5819;JI)V"
+      },
+      "com/ultrafpscore/mixin/MixinBlockRenderManager": {
+        "renderBlock": "Lnet/minecraft/class_776;method_3355(Lnet/minecraft/class_2680;Lnet/minecraft/class_2338;Lnet/minecraft/class_1920;Lnet/minecraft/class_4587;Lnet/minecraft/class_4588;ZLnet/minecraft/class_5819;)V"
+      },
+      "com/ultrafpscore/mixin/MixinChunkBuilder": {
+        "scheduleRebuild": "Lnet/minecraft/class_846$class_851;method_3654(Z)V"
+      },
+      "com/ultrafpscore/mixin/MixinClientWorld": {
+        "tickEntity": "Lnet/minecraft/class_638;method_18646(Lnet/minecraft/class_1297;)V"
+      },
+      "com/ultrafpscore/mixin/MixinEntityRenderer": {
+        "render": "Lnet/minecraft/class_897;method_3936(Lnet/minecraft/class_1297;FFLnet/minecraft/class_4587;Lnet/minecraft/class_4597;I)V"
+      },
+      "com/ultrafpscore/mixin/MixinGameRenderer": {
+        "render": "Lnet/minecraft/class_757;method_3192(FJZ)V"
+      },
+      "com/ultrafpscore/mixin/MixinKeyboard": {
+        "onKey": "Lnet/minecraft/class_309;method_1466(JIIII)V"
+      },
+      "com/ultrafpscore/mixin/MixinParticleManager": {
+        "addParticle": "Lnet/minecraft/class_702;method_3056(Lnet/minecraft/class_2394;DDDDDD)Lnet/minecraft/class_703;"
+      },
+      "com/ultrafpscore/mixin/MixinWorldRenderer": {
+        "render": "Lnet/minecraft/class_761;method_22710(Lnet/minecraft/class_4587;FJZLnet/minecraft/class_4184;Lnet/minecraft/class_757;Lnet/minecraft/class_765;Lorg/joml/Matrix4f;)V"
+      }
+    }
+  }
+}

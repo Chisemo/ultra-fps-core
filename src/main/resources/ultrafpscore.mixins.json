@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "package": "com.ultrafpscore.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "MixinWorldRenderer",
+    "MixinEntityRenderer",
+    "MixinClientWorld",
+    "MixinParticleManager",
+    "MixinBlockEntityRenderDispatcher",
+    "MixinGameRenderer",
+    "MixinDataFixerUpper",
+    "MixinKeyboard",
+    "MixinChunkBuilder",
+    "MixinAbstractBlockState"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "minVersion": "0.8",
+  "refmap": "ultrafpscore-refmap.json"
+}
